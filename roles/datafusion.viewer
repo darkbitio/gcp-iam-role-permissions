@@ -7,9 +7,13 @@
     "datafusion.instances.get",
     "datafusion.instances.getIamPolicy",
     "datafusion.instances.list",
-    "datafusion.instances.runtime",
+    "datafusion.instances.listEffectiveTags",
+    "datafusion.instances.listTagBindings",
     "datafusion.locations.get",
     "datafusion.locations.list",
+    "datafusion.namespaces.get",
+    "datafusion.namespaces.getIamPolicy",
+    "datafusion.namespaces.list",
     "datafusion.operations.get",
     "datafusion.operations.list",
     "datafusion.pipelineConnections.get",
@@ -23,6 +27,6 @@
     "resourcemanager.projects.list"
   ],
   "name": "roles/datafusion.viewer",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "Cloud Data Fusion Viewer"
 }

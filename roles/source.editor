@@ -1,0 +1,15 @@
+{
+  "description": "Editor role for Source Repository",
+  "etag": "AA==",
+  "includedPermissions": [
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list",
+    "source.repos.get",
+    "source.repos.getIamPolicy",
+    "source.repos.list",
+    "source.repos.update"
+  ],
+  "name": "roles/source.editor",
+  "stage": "GA",
+  "title": "Source Repository Editor"
+}

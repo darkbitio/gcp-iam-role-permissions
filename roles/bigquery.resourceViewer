@@ -1,5 +1,5 @@
 {
-  "description": "View all BigQuery resources but cannot make changes or purchasing decisions.",
+  "description": "Can view BigQuery workloads, but cannot create or modify slot reservations or commitments.",
   "etag": "AA==",
   "includedPermissions": [
     "bigquery.bireservations.get",
@@ -11,8 +11,11 @@
     "bigquery.jobs.listExecutionMetadata",
     "bigquery.reservationAssignments.list",
     "bigquery.reservationAssignments.search",
+    "bigquery.reservationGroups.get",
+    "bigquery.reservationGroups.list",
     "bigquery.reservations.get",
     "bigquery.reservations.list",
+    "bigquery.reservations.listFailoverDatasets",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"
   ],

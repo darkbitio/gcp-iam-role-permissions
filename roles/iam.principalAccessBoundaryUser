@@ -1,0 +1,13 @@
+{
+  "description": "View Principal Access Boundary policies and manage policy bindings to associate them with principal sets.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "iam.principalaccessboundarypolicies.bind",
+    "iam.principalaccessboundarypolicies.get",
+    "iam.principalaccessboundarypolicies.list",
+    "iam.principalaccessboundarypolicies.unbind"
+  ],
+  "name": "roles/iam.principalAccessBoundaryUser",
+  "stage": "GA",
+  "title": "Principal Access Boundary Policy User"
+}

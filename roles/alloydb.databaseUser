@@ -1,0 +1,19 @@
+{
+  "description": "Role allowing access to login as a database user.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "alloydb.clusters.get",
+    "alloydb.instances.executeSql",
+    "alloydb.instances.executeSqlReadOnly",
+    "alloydb.instances.get",
+    "alloydb.users.login",
+    "databasesconsole.locations.get",
+    "databasesconsole.locations.list",
+    "databasesconsole.studioQueries.search",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/alloydb.databaseUser",
+  "stage": "GA",
+  "title": "AlloyDB Database User"
+}

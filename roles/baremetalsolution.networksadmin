@@ -7,7 +7,10 @@
     "baremetalsolution.networks.delete",
     "baremetalsolution.networks.get",
     "baremetalsolution.networks.list",
-    "baremetalsolution.networks.update"
+    "baremetalsolution.networks.rename",
+    "baremetalsolution.networks.update",
+    "baremetalsolution.operations.get",
+    "baremetalsolution.pods.list"
   ],
   "name": "roles/baremetalsolution.networksadmin",
   "stage": "GA",

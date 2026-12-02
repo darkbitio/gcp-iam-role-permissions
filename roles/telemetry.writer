@@ -1,0 +1,12 @@
+{
+  "description": "Full access to write all telemetry data.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "logging.logEntries.create",
+    "monitoring.timeSeries.create",
+    "telemetry.traces.write"
+  ],
+  "name": "roles/telemetry.writer",
+  "stage": "GA",
+  "title": "Cloud Telemetry Writer"
+}

@@ -2,6 +2,10 @@
   "description": "Role that should be assigned to Composer Agent service account in Shared VPC host project",
   "etag": "AA==",
   "includedPermissions": [
+    "compute.networkAttachments.create",
+    "compute.networkAttachments.delete",
+    "compute.networkAttachments.get",
+    "compute.networkAttachments.update",
     "compute.networks.access",
     "compute.networks.addPeering",
     "compute.networks.get",
@@ -19,7 +23,10 @@
     "compute.subnetworks.use",
     "compute.subnetworks.useExternalIp",
     "compute.zones.get",
-    "compute.zones.list"
+    "compute.zones.list",
+    "dns.managedZones.get",
+    "dns.managedZones.list",
+    "dns.networks.targetWithPeeringZone"
   ],
   "name": "roles/composer.sharedVpcAgent",
   "stage": "GA",

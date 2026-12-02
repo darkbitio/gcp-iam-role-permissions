@@ -3,6 +3,10 @@
   "etag": "AA==",
   "includedPermissions": [
     "billing.accounts.get",
+    "compute.addresses.createInternal",
+    "compute.addresses.deleteInternal",
+    "compute.addresses.get",
+    "compute.addresses.list",
     "compute.autoscalers.create",
     "compute.autoscalers.delete",
     "compute.autoscalers.get",
@@ -62,6 +66,7 @@
     "compute.instances.use",
     "compute.machineTypes.get",
     "compute.networks.get",
+    "compute.networks.updatePolicy",
     "compute.networks.use",
     "compute.projects.get",
     "compute.projects.setCommonInstanceMetadata",

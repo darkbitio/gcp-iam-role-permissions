@@ -1,0 +1,32 @@
+{
+  "description": "Full access to Managed Flink resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "managedflink.deployments.create",
+    "managedflink.deployments.delete",
+    "managedflink.deployments.get",
+    "managedflink.deployments.list",
+    "managedflink.deployments.update",
+    "managedflink.jobs.create",
+    "managedflink.jobs.delete",
+    "managedflink.jobs.get",
+    "managedflink.jobs.list",
+    "managedflink.jobs.update",
+    "managedflink.locations.get",
+    "managedflink.locations.list",
+    "managedflink.operations.cancel",
+    "managedflink.operations.delete",
+    "managedflink.operations.get",
+    "managedflink.operations.list",
+    "managedflink.sessions.create",
+    "managedflink.sessions.delete",
+    "managedflink.sessions.get",
+    "managedflink.sessions.list",
+    "managedflink.sessions.update",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/managedflink.admin",
+  "stage": "BETA",
+  "title": "Managed Flink Admin"
+}

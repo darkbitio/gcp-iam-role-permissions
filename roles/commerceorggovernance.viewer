@@ -6,7 +6,11 @@
     "commerceorggovernance.collections.list",
     "commerceorggovernance.consumerSharingPolicies.get",
     "commerceorggovernance.organizationSettings.get",
+    "commerceorggovernance.populateCollectionJobs.list",
+    "commerceorggovernance.services.get",
     "commerceorggovernance.services.list",
+    "consumerprocurement.entitlements.get",
+    "consumerprocurement.entitlements.list",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"
   ],

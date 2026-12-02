@@ -6,7 +6,10 @@
     "baremetalsolution.nfsshares.delete",
     "baremetalsolution.nfsshares.get",
     "baremetalsolution.nfsshares.list",
-    "baremetalsolution.nfsshares.update"
+    "baremetalsolution.nfsshares.rename",
+    "baremetalsolution.nfsshares.update",
+    "baremetalsolution.operations.get",
+    "baremetalsolution.pods.list"
   ],
   "name": "roles/baremetalsolution.nfsshareseditor",
   "stage": "GA",

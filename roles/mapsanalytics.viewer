@@ -1,0 +1,20 @@
+{
+  "description": "Grants read-only access to all of the Maps Analytics resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "mapsanalytics.metricData.query",
+    "mapsanalytics.metricMetadata.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list",
+    "serviceusage.consumerpolicy.get",
+    "serviceusage.effectivepolicy.get",
+    "serviceusage.groups.list",
+    "serviceusage.groups.listMembers",
+    "serviceusage.services.list",
+    "serviceusage.services.listApis",
+    "serviceusage.values.test"
+  ],
+  "name": "roles/mapsanalytics.viewer",
+  "stage": "BETA",
+  "title": "Maps Analytics Viewer"
+}

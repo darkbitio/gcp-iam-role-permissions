@@ -1,0 +1,19 @@
+{
+  "description": "Gives the Developer Connect API Service Account access to necessary GCP resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "apphub.applications.get",
+    "apphub.services.get",
+    "apphub.services.list",
+    "apphub.workloads.get",
+    "apphub.workloads.list",
+    "developerconnect.connections.get",
+    "developerconnect.connections.httpProxyRead",
+    "developerconnect.connections.httpProxyWrite",
+    "developerconnect.gitRepositoryLinks.get",
+    "developerconnect.operations.get"
+  ],
+  "name": "roles/developerconnect.serviceAgent",
+  "stage": "GA",
+  "title": "Developer Connect Service Agent"
+}

@@ -6,6 +6,20 @@
     "aiplatform.entityTypes.get",
     "aiplatform.entityTypes.readFeatureValues",
     "aiplatform.entityTypes.streamingReadFeatureValues",
+    "aiplatform.featureGroups.get",
+    "aiplatform.featureGroups.list",
+    "aiplatform.featureMonitorJobs.get",
+    "aiplatform.featureMonitorJobs.list",
+    "aiplatform.featureMonitors.get",
+    "aiplatform.featureMonitors.list",
+    "aiplatform.featureOnlineStores.get",
+    "aiplatform.featureOnlineStores.list",
+    "aiplatform.featureViewSyncs.get",
+    "aiplatform.featureViewSyncs.list",
+    "aiplatform.featureViews.fetchFeatureValues",
+    "aiplatform.featureViews.get",
+    "aiplatform.featureViews.list",
+    "aiplatform.featureViews.searchNearestEntities",
     "aiplatform.features.get",
     "aiplatform.features.list",
     "aiplatform.featurestores.batchReadFeatureValues",
@@ -14,5 +28,5 @@
   ],
   "name": "roles/aiplatform.featurestoreDataViewer",
   "stage": "GA",
-  "title": "Vertex AI Feature Store Data Viewer"
+  "title": "Agent Platform Feature Store Data Viewer"
 }

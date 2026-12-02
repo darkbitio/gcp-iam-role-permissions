@@ -1,0 +1,18 @@
+{
+  "description": "Grants access to use all resources related to Vertex AI Provisioned Throughput",
+  "etag": "AA==",
+  "includedPermissions": [
+    "aiplatform.provisionedThroughputRevisions.get",
+    "aiplatform.provisionedThroughputRevisions.list",
+    "aiplatform.provisionedThroughputs.cancel",
+    "aiplatform.provisionedThroughputs.changeScope",
+    "aiplatform.provisionedThroughputs.create",
+    "aiplatform.provisionedThroughputs.get",
+    "aiplatform.provisionedThroughputs.list",
+    "aiplatform.provisionedThroughputs.split",
+    "aiplatform.provisionedThroughputs.update"
+  ],
+  "name": "roles/aiplatform.provisionedThroughputAdmin",
+  "stage": "BETA",
+  "title": "Vertex AI Platform Provisioned Throughput Admin"
+}

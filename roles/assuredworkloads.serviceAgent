@@ -1,11 +1,25 @@
 {
-  "description": "Gives the Assured Workloads service account access to create KMS keyrings and keys, and to monitor Assured Workloads.",
+  "description": "Gives the Assured Workloads service account access to create KMS keyrings and keys, monitor Assured Workloads and read Organization Policies.",
   "etag": "AA==",
   "includedPermissions": [
     "cloudkms.cryptoKeys.create",
     "cloudkms.keyRings.create",
+    "orgpolicy.policies.list",
+    "orgpolicy.policy.get",
+    "serviceusage.catalogs.listMembers",
+    "serviceusage.consumerpolicy.analyze",
+    "serviceusage.consumerpolicy.get",
+    "serviceusage.consumerpolicy.update",
+    "serviceusage.effectivepolicy.get",
+    "serviceusage.groups.list",
+    "serviceusage.groups.listExpandedMembers",
+    "serviceusage.groups.listMembers",
     "serviceusage.services.enable",
-    "serviceusage.services.use"
+    "serviceusage.services.get",
+    "serviceusage.services.listApis",
+    "serviceusage.services.listDependentServices",
+    "serviceusage.services.use",
+    "serviceusage.values.test"
   ],
   "name": "roles/assuredworkloads.serviceAgent",
   "stage": "GA",

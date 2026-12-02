@@ -1,0 +1,26 @@
+{
+  "description": "Role for project-level permissions for viewer of Fleet Scopes.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "gkehub.gateway.generateCredentials",
+    "gkehub.gateway.get",
+    "gkehub.memberships.get",
+    "monitoring.timeSeries.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list",
+    "serviceusage.catalogs.listMembers",
+    "serviceusage.consumerpolicy.analyze",
+    "serviceusage.consumerpolicy.get",
+    "serviceusage.effectivepolicy.get",
+    "serviceusage.groups.list",
+    "serviceusage.groups.listExpandedMembers",
+    "serviceusage.groups.listMembers",
+    "serviceusage.services.get",
+    "serviceusage.services.listApis",
+    "serviceusage.services.listDependentServices",
+    "serviceusage.values.test"
+  ],
+  "name": "roles/gkehub.scopeViewerProjectLevel",
+  "stage": "GA",
+  "title": "Fleet Project-level Scope Viewer"
+}

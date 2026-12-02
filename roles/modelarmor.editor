@@ -1,0 +1,27 @@
+{
+  "description": "Grants access to create and update all model armor resources. Intended for editors.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "modelarmor.callouts.invoke",
+    "modelarmor.floorSettings.computeEffectiveFloorSetting",
+    "modelarmor.floorSettings.get",
+    "modelarmor.locations.get",
+    "modelarmor.locations.list",
+    "modelarmor.templates.create",
+    "modelarmor.templates.delete",
+    "modelarmor.templates.get",
+    "modelarmor.templates.list",
+    "modelarmor.templates.update",
+    "modelarmor.templates.useToSanitizeInput",
+    "modelarmor.templates.useToSanitizeModelResponse",
+    "modelarmor.templates.useToSanitizeOutput",
+    "modelarmor.templates.useToSanitizeUserPrompt",
+    "modelarmor.templates.useToStreamSanitizeModelResponse",
+    "modelarmor.templates.useToStreamSanitizeUserPrompt",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/modelarmor.editor",
+  "stage": "GA",
+  "title": "Model Armor Editor"
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Read access to security center issues",
+  "etag": "AA==",
+  "includedPermissions": [
+    "securitycenter.graphs.get",
+    "securitycenter.graphs.query",
+    "securitycenter.issues.get",
+    "securitycenter.issues.group",
+    "securitycenter.issues.list",
+    "securitycenter.issues.listFilterValues",
+    "securitycenter.issues.retrieve",
+    "securitycenter.issues.search",
+    "securitycenter.issues.searchImpactedResources"
+  ],
+  "name": "roles/securitycenter.issuesViewer",
+  "stage": "GA",
+  "title": "Security Center Issues Viewer"
+}

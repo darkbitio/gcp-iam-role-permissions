@@ -4,6 +4,9 @@
   "includedPermissions": [
     "spanner.backupOperations.get",
     "spanner.backupOperations.list",
+    "spanner.backupSchedules.create",
+    "spanner.backupSchedules.get",
+    "spanner.backupSchedules.list",
     "spanner.backups.copy",
     "spanner.backups.create",
     "spanner.backups.get",
@@ -11,6 +14,7 @@
     "spanner.databases.createBackup",
     "spanner.databases.get",
     "spanner.databases.list",
+    "spanner.instancePartitions.get",
     "spanner.instances.get"
   ],
   "name": "roles/spanner.backupWriter",

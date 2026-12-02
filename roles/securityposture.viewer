@@ -1,0 +1,22 @@
+{
+  "description": "Read only access to all the SecurityPosture Service resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "resourcemanager.organizations.get",
+    "securityposture.locations.get",
+    "securityposture.locations.list",
+    "securityposture.operations.get",
+    "securityposture.operations.list",
+    "securityposture.postureDeployments.get",
+    "securityposture.postureDeployments.list",
+    "securityposture.postureTemplates.get",
+    "securityposture.postureTemplates.list",
+    "securityposture.postures.get",
+    "securityposture.postures.list",
+    "securityposture.reports.get",
+    "securityposture.reports.list"
+  ],
+  "name": "roles/securityposture.viewer",
+  "stage": "GA",
+  "title": "Security Posture Viewer"
+}

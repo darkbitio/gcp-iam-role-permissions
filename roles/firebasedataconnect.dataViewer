@@ -1,0 +1,14 @@
+{
+  "description": "Readonly access to data sources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "firebasedataconnect.connectors.impersonateQuery",
+    "firebasedataconnect.services.executeGraphqlRead",
+    "firebasedataconnect.services.introspectGraphql",
+    "firebasedataconnect.services.postgrestQueryFunction",
+    "firebasedataconnect.services.postgrestSelect"
+  ],
+  "name": "roles/firebasedataconnect.dataViewer",
+  "stage": "BETA",
+  "title": "Firebase SQL Connect API Data Viewer"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Grants access to retrieve and exchange credentials from auth providers and authorizations.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "agentidentity.authProviders.exchangeCredentials",
+    "agentidentity.authProviders.retrieveCredentials",
+    "agentidentity.authorizations.exchangeCredentials",
+    "agentidentity.authorizations.retrieveCredentials"
+  ],
+  "name": "roles/agentidentity.user",
+  "stage": "GA",
+  "title": "Agent Identity User"
+}

@@ -1,0 +1,25 @@
+{
+  "etag": "AA==",
+  "includedPermissions": [
+    "compute.acceleratorTypes.list",
+    "compute.advice.calendarMode",
+    "compute.futureReservations.cancel",
+    "compute.futureReservations.create",
+    "compute.futureReservations.delete",
+    "compute.futureReservations.get",
+    "compute.futureReservations.list",
+    "compute.futureReservations.update",
+    "compute.instanceTemplates.list",
+    "compute.machineTypes.list",
+    "compute.regions.list",
+    "compute.reservationBlocks.performMaintenance",
+    "compute.reservationSubBlocks.performMaintenance",
+    "compute.reservationSubBlocks.reportFaulty",
+    "compute.reservations.create",
+    "compute.reservations.performMaintenance",
+    "compute.zones.list"
+  ],
+  "name": "roles/compute.futureReservationAdmin",
+  "stage": "BETA",
+  "title": "Compute Future Reservation Admin"
+}

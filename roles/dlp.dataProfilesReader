@@ -2,8 +2,11 @@
   "description": "Read DLP profiles.",
   "etag": "AA==",
   "includedPermissions": [
+    "dlp.charts.get",
     "dlp.columnDataProfiles.get",
     "dlp.columnDataProfiles.list",
+    "dlp.fileStoreProfiles.get",
+    "dlp.fileStoreProfiles.list",
     "dlp.projectDataProfiles.get",
     "dlp.projectDataProfiles.list",
     "dlp.tableDataProfiles.get",

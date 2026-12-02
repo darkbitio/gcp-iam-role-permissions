@@ -3,14 +3,21 @@
   "etag": "AA==",
   "includedPermissions": [
     "monitoring.timeSeries.list",
+    "recaptchaenterprise.firewallpolicies.get",
+    "recaptchaenterprise.firewallpolicies.list",
     "recaptchaenterprise.keys.get",
     "recaptchaenterprise.keys.list",
+    "recaptchaenterprise.keys.listEffectiveTags",
+    "recaptchaenterprise.keys.listTagBindings",
     "recaptchaenterprise.metrics.get",
+    "recaptchaenterprise.policies.get",
     "recaptchaenterprise.projectmetadata.get",
+    "recaptchaenterprise.relatedaccountgroupmemberships.list",
+    "recaptchaenterprise.relatedaccountgroups.list",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"
   ],
   "name": "roles/recaptchaenterprise.viewer",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "reCAPTCHA Enterprise Viewer"
 }

@@ -1,0 +1,21 @@
+{
+  "description": "Full access to Cloud Controls Partner resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "cloudcontrolspartner.accessapprovalrequests.list",
+    "cloudcontrolspartner.customers.create",
+    "cloudcontrolspartner.customers.delete",
+    "cloudcontrolspartner.customers.get",
+    "cloudcontrolspartner.customers.list",
+    "cloudcontrolspartner.ekmconnections.get",
+    "cloudcontrolspartner.inspectabilityevents.get",
+    "cloudcontrolspartner.partnerpermissions.get",
+    "cloudcontrolspartner.partners.get",
+    "cloudcontrolspartner.platformcontrols.get",
+    "cloudcontrolspartner.violations.list",
+    "cloudcontrolspartner.workloads.list"
+  ],
+  "name": "roles/cloudcontrolspartner.admin",
+  "stage": "GA",
+  "title": "Cloud Controls Partner Admin"
+}

@@ -4,6 +4,14 @@
   "includedPermissions": [
     "bigquery.config.get",
     "bigquery.jobs.create",
+    "cloudaicompanion.operations.get",
+    "cloudaicompanion.topics.create",
+    "dataform.folders.create",
+    "dataform.locations.get",
+    "dataform.locations.list",
+    "dataform.repositories.create",
+    "dataform.repositories.list",
+    "geminidataanalytics.locations.chat",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"
   ],

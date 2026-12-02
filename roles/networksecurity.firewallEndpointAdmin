@@ -1,0 +1,31 @@
+{
+  "description": "Enables full access to firewall endpoint and firewall endpoint association resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "networksecurity.firewallEndpointAssociations.create",
+    "networksecurity.firewallEndpointAssociations.delete",
+    "networksecurity.firewallEndpointAssociations.get",
+    "networksecurity.firewallEndpointAssociations.list",
+    "networksecurity.firewallEndpointAssociations.update",
+    "networksecurity.firewallEndpoints.create",
+    "networksecurity.firewallEndpoints.createVerdictChangeRequest",
+    "networksecurity.firewallEndpoints.delete",
+    "networksecurity.firewallEndpoints.get",
+    "networksecurity.firewallEndpoints.getVerdictChangeRequest",
+    "networksecurity.firewallEndpoints.getWildfireReport",
+    "networksecurity.firewallEndpoints.getWildfireSample",
+    "networksecurity.firewallEndpoints.list",
+    "networksecurity.firewallEndpoints.listVerdictChangeRequests",
+    "networksecurity.firewallEndpoints.submitVerdictChangeRequest",
+    "networksecurity.firewallEndpoints.update",
+    "networksecurity.firewallEndpoints.use",
+    "networksecurity.firewallEndpoints.useWildfire",
+    "networksecurity.operations.get",
+    "networksecurity.operations.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/networksecurity.firewallEndpointAdmin",
+  "stage": "BETA",
+  "title": "Firewall Endpoint Admin"
+}

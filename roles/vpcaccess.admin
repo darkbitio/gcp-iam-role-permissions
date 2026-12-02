@@ -8,7 +8,7 @@
     "vpcaccess.connectors.delete",
     "vpcaccess.connectors.get",
     "vpcaccess.connectors.list",
-    "vpcaccess.connectors.use",
+    "vpcaccess.connectors.update",
     "vpcaccess.locations.list",
     "vpcaccess.operations.get",
     "vpcaccess.operations.list"

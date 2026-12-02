@@ -1,0 +1,22 @@
+{
+  "description": "Grants read & write access to all Parameter Manager ParameterVersion resources. Intended for users & applications that need to view Parameters and perform create/read/update/delete/list operations on ParameterVersions only.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "parametermanager.locations.get",
+    "parametermanager.locations.list",
+    "parametermanager.parameterVersions.create",
+    "parametermanager.parameterVersions.delete",
+    "parametermanager.parameterVersions.get",
+    "parametermanager.parameterVersions.list",
+    "parametermanager.parameterVersions.update",
+    "parametermanager.parameters.get",
+    "parametermanager.parameters.list",
+    "parametermanager.parameters.listEffectiveTags",
+    "parametermanager.parameters.listTagBindings",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/parametermanager.parameterVersionManager",
+  "stage": "GA",
+  "title": "Parameter Manager Parameter Version Manager"
+}

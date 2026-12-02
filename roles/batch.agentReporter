@@ -1,10 +1,10 @@
 {
-  "description": "Reporter of batch agent states.",
+  "description": "Reporter of Batch agent states.",
   "etag": "AA==",
   "includedPermissions": [
     "batch.states.report"
   ],
   "name": "roles/batch.agentReporter",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "Batch Agent Reporter"
 }

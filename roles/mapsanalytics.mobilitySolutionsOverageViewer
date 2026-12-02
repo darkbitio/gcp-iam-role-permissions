@@ -1,0 +1,18 @@
+{
+  "description": "Grants read-only access to Mobility Solutions Overages metric data.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "mapsanalytics.metricData.queryMobilitySolutionsOverageData",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list",
+    "serviceusage.consumerpolicy.get",
+    "serviceusage.effectivepolicy.get",
+    "serviceusage.groups.list",
+    "serviceusage.groups.listMembers",
+    "serviceusage.services.list",
+    "serviceusage.values.test"
+  ],
+  "name": "roles/mapsanalytics.mobilitySolutionsOverageViewer",
+  "stage": "BETA",
+  "title": "Mobility Solutions Overages Viewer"
+}

@@ -1,0 +1,22 @@
+{
+  "description": "Admin access to Developer Connect Insights resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "developerconnect.deploymentEvents.get",
+    "developerconnect.deploymentEvents.list",
+    "developerconnect.insightsConfigs.create",
+    "developerconnect.insightsConfigs.delete",
+    "developerconnect.insightsConfigs.get",
+    "developerconnect.insightsConfigs.list",
+    "developerconnect.insightsConfigs.update",
+    "developerconnect.locations.get",
+    "developerconnect.locations.list",
+    "developerconnect.operations.get",
+    "developerconnect.operations.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/developerconnect.insightsAdmin",
+  "stage": "GA",
+  "title": "Developer Connect Insights Admin"
+}

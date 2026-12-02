@@ -1,0 +1,17 @@
+{
+  "description": "Viewer role for Database Insights recommendation data",
+  "etag": "AA==",
+  "includedPermissions": [
+    "databaseinsights.indexRecommendations.query",
+    "databaseinsights.locations.get",
+    "databaseinsights.locations.list",
+    "databaseinsights.recommendations.query",
+    "databaseinsights.resourceRecommendations.query",
+    "databaseinsights.workloadRecommendations.fetch",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/databaseinsights.recommendationViewer",
+  "stage": "GA",
+  "title": "Database Insights recommendation viewer"
+}

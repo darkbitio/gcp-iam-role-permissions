@@ -19,7 +19,12 @@
     "recommender.locations.get",
     "recommender.locations.list",
     "resourcemanager.projects.get",
-    "resourcemanager.projects.list"
+    "resourcemanager.projects.list",
+    "securitycenter.findings.group",
+    "securitycenter.userinterfacemetadata.get",
+    "securitycentermanagement.securityCommandCenter.activate",
+    "securitycentermanagement.securityCommandCenter.checkActivationOperation",
+    "securitycentermanagement.securityCommandCenter.checkEligibility"
   ],
   "name": "roles/recommender.iamAdmin",
   "stage": "GA",

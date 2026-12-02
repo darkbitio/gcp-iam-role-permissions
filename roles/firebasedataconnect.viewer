@@ -1,0 +1,30 @@
+{
+  "description": "Readonly access to Firebase SQL Connect API resources. This role does not grant any access to data.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "firebasedataconnect.connectorRevisions.get",
+    "firebasedataconnect.connectorRevisions.list",
+    "firebasedataconnect.connectors.get",
+    "firebasedataconnect.connectors.list",
+    "firebasedataconnect.locations.get",
+    "firebasedataconnect.locations.list",
+    "firebasedataconnect.operations.get",
+    "firebasedataconnect.operations.list",
+    "firebasedataconnect.schemaRevisions.get",
+    "firebasedataconnect.schemaRevisions.list",
+    "firebasedataconnect.schemas.get",
+    "firebasedataconnect.schemas.list",
+    "firebasedataconnect.services.generateQuery",
+    "firebasedataconnect.services.generateSchema",
+    "firebasedataconnect.services.get",
+    "firebasedataconnect.services.introspectGraphql",
+    "firebasedataconnect.services.list",
+    "firebasedataconnect.services.listEffectiveTags",
+    "firebasedataconnect.services.listTagBindings",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/firebasedataconnect.viewer",
+  "stage": "BETA",
+  "title": "Firebase SQL Connect API Viewer"
+}

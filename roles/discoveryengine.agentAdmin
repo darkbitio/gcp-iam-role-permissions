@@ -1,0 +1,24 @@
+{
+  "description": "Grants admin-level access to Agent resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "discoveryengine.agentFiles.delete",
+    "discoveryengine.agentFiles.download",
+    "discoveryengine.agentFiles.import",
+    "discoveryengine.agentFiles.list",
+    "discoveryengine.agentFiles.upload",
+    "discoveryengine.agentIamProposals.get",
+    "discoveryengine.agentIamProposals.list",
+    "discoveryengine.agents.create",
+    "discoveryengine.agents.delete",
+    "discoveryengine.agents.get",
+    "discoveryengine.agents.getIamPolicy",
+    "discoveryengine.agents.list",
+    "discoveryengine.agents.manage",
+    "discoveryengine.agents.setIamPolicy",
+    "discoveryengine.agents.update"
+  ],
+  "name": "roles/discoveryengine.agentAdmin",
+  "stage": "BETA",
+  "title": "Agent Admin"
+}

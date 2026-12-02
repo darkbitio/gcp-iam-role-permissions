@@ -1,0 +1,15 @@
+{
+  "description": "Grants Agent Gateway Service Agent permissions required to do DNS peering, to look up Agent Registry entities via AppHub Endpoint, and to call Prism.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "agentregistry.aiApplications.get",
+    "agentregistry.bindings.fetchAvailable",
+    "apphubendpoint.locations.lookup",
+    "dns.networks.targetWithPeeringZone",
+    "serviceextensions.callouts.invoke",
+    "serviceusage.services.use"
+  ],
+  "name": "roles/agentgateway.serviceAgent",
+  "stage": "GA",
+  "title": "Agent Gateway Service Agent"
+}

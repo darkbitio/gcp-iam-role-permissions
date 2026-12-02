@@ -1,0 +1,32 @@
+{
+  "description": "Admin role for Database Center resource data",
+  "etag": "AA==",
+  "includedPermissions": [
+    "cloudaicompanion.entitlements.get",
+    "databasecenter.databaseGroups.list",
+    "databasecenter.fleetHealthStats.list",
+    "databasecenter.fleetInsights.list",
+    "databasecenter.fleetStats.list",
+    "databasecenter.locations.list",
+    "databasecenter.products.list",
+    "databasecenter.queryStats.list",
+    "databasecenter.reportConfigs.create",
+    "databasecenter.reportConfigs.delete",
+    "databasecenter.reportConfigs.get",
+    "databasecenter.reportConfigs.list",
+    "databasecenter.reportConfigs.update",
+    "databasecenter.userLabels.list",
+    "databasecenter.userTags.list",
+    "databasesconsole.databaseCenterViews.create",
+    "databasesconsole.databaseCenterViews.delete",
+    "databasesconsole.databaseCenterViews.search",
+    "databasesconsole.databaseCenterViews.update",
+    "databasesconsole.locations.get",
+    "databasesconsole.locations.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/databasecenter.admin",
+  "stage": "GA",
+  "title": "Database Center Admin"
+}

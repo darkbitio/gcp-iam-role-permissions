@@ -4,9 +4,11 @@
   "includedPermissions": [
     "advisorynotifications.notifications.get",
     "advisorynotifications.notifications.list",
-    "resourcemanager.organizations.get"
+    "advisorynotifications.settings.get",
+    "resourcemanager.organizations.get",
+    "resourcemanager.projects.get"
   ],
   "name": "roles/advisorynotifications.viewer",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "Advisory Notifications Viewer"
 }

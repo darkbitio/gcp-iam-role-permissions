@@ -1,0 +1,17 @@
+{
+  "description": "Admin role for telemetry",
+  "etag": "AA==",
+  "includedPermissions": [
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list",
+    "telemetry.consumers.getIamPolicy",
+    "telemetry.consumers.setIamPolicy",
+    "telemetry.consumers.writeLogs",
+    "telemetry.consumers.writeMetrics",
+    "telemetry.consumers.writeTraces",
+    "telemetry.traces.write"
+  ],
+  "name": "roles/telemetry.admin",
+  "stage": "GA",
+  "title": "Telemetry Admin"
+}

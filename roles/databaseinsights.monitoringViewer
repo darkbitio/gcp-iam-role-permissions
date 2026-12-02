@@ -1,0 +1,23 @@
+{
+  "description": "Viewer role for Database Insights monitoring data",
+  "etag": "AA==",
+  "includedPermissions": [
+    "databaseinsights.activeQueries.fetch",
+    "databaseinsights.activeSessionHistory.query",
+    "databaseinsights.activitySummary.fetch",
+    "databaseinsights.aggregatedStats.query",
+    "databaseinsights.locations.get",
+    "databaseinsights.locations.list",
+    "databaseinsights.queryStats.fetch",
+    "databaseinsights.queryTimeSeries.fetch",
+    "databaseinsights.timeSeries.query",
+    "databaseinsights.waitEventStats.fetch",
+    "databaseinsights.waitEventTimeSeries.fetch",
+    "databaseinsights.workloadRecommendations.fetch",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/databaseinsights.monitoringViewer",
+  "stage": "GA",
+  "title": "Database Insights monitoring viewer"
+}

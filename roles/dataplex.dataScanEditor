@@ -2,6 +2,15 @@
   "description": "Write access to DataScan resources.",
   "etag": "AA==",
   "includedPermissions": [
+    "dataplex.agentTasks.create",
+    "dataplex.agentTasks.delete",
+    "dataplex.agentTasks.get",
+    "dataplex.agentTasks.getData",
+    "dataplex.agentTasks.getIamPolicy",
+    "dataplex.agentTasks.list",
+    "dataplex.agentTasks.run",
+    "dataplex.agentTasks.update",
+    "dataplex.datascans.cancel",
     "dataplex.datascans.create",
     "dataplex.datascans.delete",
     "dataplex.datascans.get",
@@ -9,7 +18,9 @@
     "dataplex.datascans.getIamPolicy",
     "dataplex.datascans.list",
     "dataplex.datascans.run",
-    "dataplex.datascans.update"
+    "dataplex.datascans.update",
+    "dataplex.operations.get",
+    "dataplex.operations.list"
   ],
   "name": "roles/dataplex.dataScanEditor",
   "stage": "GA",

@@ -1,0 +1,21 @@
+{
+  "description": "Gives Firebase Data Connect access to administer Cloud SQL instances.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "cloudsql.databases.create",
+    "cloudsql.databases.get",
+    "cloudsql.instances.connect",
+    "cloudsql.instances.create",
+    "cloudsql.instances.get",
+    "cloudsql.instances.list",
+    "cloudsql.instances.login",
+    "cloudsql.instances.update",
+    "cloudsql.users.create",
+    "cloudsql.users.get",
+    "run.routes.invoke",
+    "serviceusage.services.use"
+  ],
+  "name": "roles/firebasedataconnect.serviceAgent",
+  "stage": "GA",
+  "title": "Firebase Data Connect Service Agent"
+}

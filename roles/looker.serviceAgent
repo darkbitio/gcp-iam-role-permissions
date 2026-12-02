@@ -1,0 +1,27 @@
+{
+  "description": "Legacy role that gives the Looker service account permission to manage customer resources, including BigQuery",
+  "etag": "AA==",
+  "includedPermissions": [
+    "bigquery.config.get",
+    "bigquery.datasets.get",
+    "bigquery.jobs.create",
+    "bigquery.models.export",
+    "bigquery.models.getData",
+    "bigquery.models.getMetadata",
+    "bigquery.models.list",
+    "bigquery.tables.create",
+    "bigquery.tables.createSnapshot",
+    "bigquery.tables.export",
+    "bigquery.tables.get",
+    "bigquery.tables.getData",
+    "bigquery.tables.list",
+    "compute.globalAddresses.get",
+    "looker.backups.create",
+    "looker.instances.get",
+    "resourcemanager.projects.get",
+    "serviceusage.services.use"
+  ],
+  "name": "roles/looker.serviceAgent",
+  "stage": "GA",
+  "title": "(Legacy) Looker Service Agent"
+}

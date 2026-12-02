@@ -2,8 +2,10 @@
   "description": "Get and list access to tasks, queues, and locations.",
   "etag": "AA==",
   "includedPermissions": [
+    "cloudtasks.cmekConfig.get",
     "cloudtasks.locations.get",
     "cloudtasks.locations.list",
+    "cloudtasks.operations.get",
     "cloudtasks.queues.get",
     "cloudtasks.queues.list",
     "cloudtasks.tasks.fullView",
@@ -14,6 +16,6 @@
     "resourcemanager.projects.list"
   ],
   "name": "roles/cloudtasks.viewer",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "Cloud Tasks Viewer"
 }

@@ -2,8 +2,20 @@
   "description": "Read-only access to Connect Gateway.",
   "etag": "AA==",
   "includedPermissions": [
+    "gkehub.gateway.generateCredentials",
     "gkehub.gateway.get",
-    "serviceusage.services.get"
+    "gkehub.memberships.get",
+    "serviceusage.catalogs.listMembers",
+    "serviceusage.consumerpolicy.analyze",
+    "serviceusage.consumerpolicy.get",
+    "serviceusage.effectivepolicy.get",
+    "serviceusage.groups.list",
+    "serviceusage.groups.listExpandedMembers",
+    "serviceusage.groups.listMembers",
+    "serviceusage.services.get",
+    "serviceusage.services.listApis",
+    "serviceusage.services.listDependentServices",
+    "serviceusage.values.test"
   ],
   "name": "roles/gkehub.gatewayReader",
   "stage": "GA",

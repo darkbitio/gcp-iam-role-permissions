@@ -2,6 +2,8 @@
   "description": "Permission to create Cloud Deploy releases and rollouts.",
   "etag": "AA==",
   "includedPermissions": [
+    "clouddeploy.config.get",
+    "clouddeploy.customTargetTypes.get",
     "clouddeploy.deliveryPipelines.get",
     "clouddeploy.jobRuns.get",
     "clouddeploy.jobRuns.list",
@@ -14,9 +16,12 @@
     "clouddeploy.releases.create",
     "clouddeploy.releases.get",
     "clouddeploy.releases.list",
+    "clouddeploy.rollouts.advance",
+    "clouddeploy.rollouts.cancel",
     "clouddeploy.rollouts.create",
     "clouddeploy.rollouts.get",
     "clouddeploy.rollouts.list",
+    "clouddeploy.rollouts.rollback",
     "clouddeploy.targets.get",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"

@@ -2,7 +2,6 @@
   "description": "Grants access to view all resources and process documents in Document AI",
   "etag": "AA==",
   "includedPermissions": [
-    "documentai.dataLabelingJobs.list",
     "documentai.datasetSchemas.get",
     "documentai.datasets.get",
     "documentai.datasets.getDocuments",
@@ -31,6 +30,14 @@
     "documentai.processors.list",
     "documentai.processors.processBatch",
     "documentai.processors.processOnline",
+    "documentai.rules.get",
+    "documentai.rules.list",
+    "documentai.schemaVersions.get",
+    "documentai.schemaVersions.list",
+    "documentai.schemas.get",
+    "documentai.schemas.list",
+    "documentai.validators.get",
+    "documentai.validators.list",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"
   ],

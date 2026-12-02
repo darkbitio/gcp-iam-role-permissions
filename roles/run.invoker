@@ -1,7 +1,8 @@
 {
-  "description": "Can invoke a Cloud Run service.",
+  "description": "Can invoke Cloud Run services, instances and execute Cloud Run jobs.",
   "etag": "AA==",
   "includedPermissions": [
+    "run.instances.invoke",
     "run.jobs.run",
     "run.routes.invoke"
   ],

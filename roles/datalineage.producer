@@ -3,8 +3,11 @@
   "etag": "AA==",
   "includedPermissions": [
     "datalineage.events.create",
+    "datalineage.locations.processOpenLineageMessage",
+    "datalineage.processRevisions.insert",
     "datalineage.processes.create",
     "datalineage.processes.get",
+    "datalineage.processes.markAsDeleted",
     "datalineage.processes.update",
     "datalineage.runs.create",
     "datalineage.runs.get",
@@ -13,6 +16,6 @@
     "resourcemanager.projects.list"
   ],
   "name": "roles/datalineage.producer",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "Data Lineage Events Producer"
 }

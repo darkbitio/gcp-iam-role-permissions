@@ -1,0 +1,12 @@
+{
+  "description": "Grants Chrome Remote Desktop Service Agent access to Google Compute Engine metadata.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "compute.instanceSettings.get",
+    "compute.instances.get",
+    "compute.projects.get"
+  ],
+  "name": "roles/remotingcloud.serviceAgent",
+  "stage": "GA",
+  "title": "Remoting Cloud Service Agent"
+}

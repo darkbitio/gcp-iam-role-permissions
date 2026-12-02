@@ -1,0 +1,12 @@
+{
+  "description": "Read-only access to Principal Access Boundary policies and their associated bindings.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "iam.principalaccessboundarypolicies.get",
+    "iam.principalaccessboundarypolicies.list",
+    "iam.principalaccessboundarypolicies.searchPolicyBindings"
+  ],
+  "name": "roles/iam.principalAccessBoundaryViewer",
+  "stage": "GA",
+  "title": "Principal Access Boundary Policy Viewer"
+}

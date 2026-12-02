@@ -1,0 +1,12 @@
+{
+  "description": "A pull request approver can approve pull requests in a repository.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list",
+    "securesourcemanager.repositories.approvePullRequests"
+  ],
+  "name": "roles/securesourcemanager.repoPullRequestApprover",
+  "stage": "GA",
+  "title": "Secure Source Manager Repository Pull Request Approver"
+}

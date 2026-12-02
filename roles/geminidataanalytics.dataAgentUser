@@ -1,0 +1,12 @@
+{
+  "description": "Chat and View access to Gemini Data Analytics resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "geminidataanalytics.dataAgents.chat",
+    "geminidataanalytics.dataAgents.get",
+    "geminidataanalytics.dataAgents.list"
+  ],
+  "name": "roles/geminidataanalytics.dataAgentUser",
+  "stage": "GA",
+  "title": "Gemini Data Analytics Data Agent User"
+}

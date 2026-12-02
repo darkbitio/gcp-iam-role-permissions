@@ -1,0 +1,14 @@
+{
+  "description": "Viewer role for Source Repository",
+  "etag": "AA==",
+  "includedPermissions": [
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list",
+    "source.repos.get",
+    "source.repos.getIamPolicy",
+    "source.repos.list"
+  ],
+  "name": "roles/source.viewer",
+  "stage": "GA",
+  "title": "Source Repository Viewer"
+}

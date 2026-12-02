@@ -1,0 +1,12 @@
+{
+  "description": "Grants viewer access to Agent Platform Sessions",
+  "etag": "AA==",
+  "includedPermissions": [
+    "aiplatform.sessionEvents.list",
+    "aiplatform.sessions.get",
+    "aiplatform.sessions.list"
+  ],
+  "name": "roles/aiplatform.sessionViewer",
+  "stage": "GA",
+  "title": "Agent Platform Sessions Viewer Role"
+}

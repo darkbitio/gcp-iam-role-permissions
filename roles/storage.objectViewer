@@ -1,9 +1,13 @@
 {
-  "description": "Read access to GCS objects.",
+  "description": "Grants access to view objects and their metadata, excluding ACLs. Can also list the objects in a bucket.",
   "etag": "AA==",
   "includedPermissions": [
     "resourcemanager.projects.get",
     "resourcemanager.projects.list",
+    "storage.folders.get",
+    "storage.folders.list",
+    "storage.managedFolders.get",
+    "storage.managedFolders.list",
     "storage.objects.get",
     "storage.objects.list"
   ],

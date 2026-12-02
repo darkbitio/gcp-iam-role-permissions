@@ -1,0 +1,20 @@
+{
+  "description": "Readonly access to Privileged Access Manager resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "privilegedaccessmanager.entitlements.get",
+    "privilegedaccessmanager.entitlements.list",
+    "privilegedaccessmanager.grants.get",
+    "privilegedaccessmanager.grants.list",
+    "privilegedaccessmanager.locations.get",
+    "privilegedaccessmanager.locations.list",
+    "privilegedaccessmanager.operations.get",
+    "privilegedaccessmanager.operations.list",
+    "privilegedaccessmanager.settings.fetchEffective",
+    "privilegedaccessmanager.settings.get",
+    "resourcemanager.projects.get"
+  ],
+  "name": "roles/privilegedaccessmanager.viewer",
+  "stage": "GA",
+  "title": "Privileged Access Manager Viewer"
+}

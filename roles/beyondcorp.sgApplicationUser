@@ -1,0 +1,10 @@
+{
+  "description": "Access SecurityGateway Application resource",
+  "etag": "AA==",
+  "includedPermissions": [
+    "beyondcorp.sgApplications.access"
+  ],
+  "name": "roles/beyondcorp.sgApplicationUser",
+  "stage": "BETA",
+  "title": "Cloud BeyondCorp SecurityGateway Application resource User"
+}

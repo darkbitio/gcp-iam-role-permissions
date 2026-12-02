@@ -6,14 +6,15 @@
     "compute.forwardingRules.get",
     "compute.globalForwardingRules.get",
     "logging.logEntries.create",
-    "meshconfig.projects.get",
+    "logging.logEntries.route",
     "monitoring.metricDescriptors.create",
     "monitoring.metricDescriptors.get",
     "monitoring.metricDescriptors.list",
     "monitoring.monitoredResourceDescriptors.get",
     "monitoring.monitoredResourceDescriptors.list",
     "monitoring.timeSeries.create",
-    "serviceusage.services.use"
+    "serviceusage.services.use",
+    "telemetry.traces.write"
   ],
   "name": "roles/meshdataplane.serviceAgent",
   "stage": "GA",

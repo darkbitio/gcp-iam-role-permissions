@@ -1,0 +1,21 @@
+{
+  "description": "Readonly access to Managed Flink resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "managedflink.deployments.get",
+    "managedflink.deployments.list",
+    "managedflink.jobs.get",
+    "managedflink.jobs.list",
+    "managedflink.locations.get",
+    "managedflink.locations.list",
+    "managedflink.operations.get",
+    "managedflink.operations.list",
+    "managedflink.sessions.get",
+    "managedflink.sessions.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/managedflink.viewer",
+  "stage": "BETA",
+  "title": "Managed Flink Viewer"
+}

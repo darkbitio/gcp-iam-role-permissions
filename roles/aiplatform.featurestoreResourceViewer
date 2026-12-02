@@ -1,9 +1,21 @@
 {
-  "description": "Viewer of all resources in Vertex AI Feature Store but cannot make changes.",
+  "description": "Viewer of all resources in Agent Platform Feature Store but cannot make changes.",
   "etag": "AA==",
   "includedPermissions": [
     "aiplatform.entityTypes.get",
     "aiplatform.entityTypes.list",
+    "aiplatform.featureGroups.get",
+    "aiplatform.featureGroups.list",
+    "aiplatform.featureMonitorJobs.get",
+    "aiplatform.featureMonitorJobs.list",
+    "aiplatform.featureMonitors.get",
+    "aiplatform.featureMonitors.list",
+    "aiplatform.featureOnlineStores.get",
+    "aiplatform.featureOnlineStores.list",
+    "aiplatform.featureViewSyncs.get",
+    "aiplatform.featureViewSyncs.list",
+    "aiplatform.featureViews.get",
+    "aiplatform.featureViews.list",
     "aiplatform.features.get",
     "aiplatform.features.list",
     "aiplatform.featurestores.get",
@@ -14,5 +26,5 @@
   ],
   "name": "roles/aiplatform.featurestoreResourceViewer",
   "stage": "GA",
-  "title": "Vertex AI Feature Store Resource Viewer"
+  "title": "Agent Platform Feature Store Resource Viewer"
 }

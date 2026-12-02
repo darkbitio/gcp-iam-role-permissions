@@ -1,0 +1,20 @@
+{
+  "description": "Grants access to view auth providers, authorizations, and access summaries.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "agentidentity.accessSummaries.get",
+    "agentidentity.accessSummaries.list",
+    "agentidentity.authProviders.get",
+    "agentidentity.authProviders.getIamPolicy",
+    "agentidentity.authProviders.list",
+    "agentidentity.authProviders.queryWorkloads",
+    "agentidentity.authorizations.get",
+    "agentidentity.authorizations.getIamPolicy",
+    "agentidentity.authorizations.list",
+    "agentidentity.locations.get",
+    "agentidentity.locations.list"
+  ],
+  "name": "roles/agentidentity.viewer",
+  "stage": "GA",
+  "title": "Agent Identity Viewer"
+}

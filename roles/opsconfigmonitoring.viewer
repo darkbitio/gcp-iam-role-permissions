@@ -1,0 +1,12 @@
+{
+  "description": "Viewer role for Ops Config Monitoring",
+  "etag": "AA==",
+  "includedPermissions": [
+    "opsconfigmonitoring.resourceMetadata.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/opsconfigmonitoring.viewer",
+  "stage": "BETA",
+  "title": "Ops Config Monitoring Viewer"
+}

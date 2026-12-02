@@ -1,0 +1,25 @@
+{
+  "description": "Admin role for Google Workspace Add-ons",
+  "etag": "AA==",
+  "includedPermissions": [
+    "chat.bots.get",
+    "chat.bots.update",
+    "gsuiteaddons.authorizations.get",
+    "gsuiteaddons.chatAppConfigs.get",
+    "gsuiteaddons.chatAppConfigs.update",
+    "gsuiteaddons.deployments.create",
+    "gsuiteaddons.deployments.delete",
+    "gsuiteaddons.deployments.execute",
+    "gsuiteaddons.deployments.get",
+    "gsuiteaddons.deployments.install",
+    "gsuiteaddons.deployments.installStatus",
+    "gsuiteaddons.deployments.list",
+    "gsuiteaddons.deployments.uninstall",
+    "gsuiteaddons.deployments.update",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/gsuiteaddons.admin",
+  "stage": "GA",
+  "title": "Google Workspace Add-ons Admin"
+}

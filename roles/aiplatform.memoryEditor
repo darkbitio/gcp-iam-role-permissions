@@ -1,0 +1,14 @@
+{
+  "description": "Grants edit access to Agent Platform Memory Bank.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "aiplatform.memories.create",
+    "aiplatform.memories.delete",
+    "aiplatform.memories.generate",
+    "aiplatform.memories.update",
+    "aiplatform.memoryRevisions.rollback"
+  ],
+  "name": "roles/aiplatform.memoryEditor",
+  "stage": "GA",
+  "title": "Agent Platform Memory Bank Editor Role"
+}

@@ -1,15 +1,16 @@
 {
-  "description": "Connectivity access to Cloud AlloyDB instances.",
+  "description": "Connectivity access to AlloyDB instances.",
   "etag": "AA==",
   "includedPermissions": [
     "alloydb.clusters.generateClientCertificate",
     "alloydb.clusters.get",
     "alloydb.instances.connect",
     "alloydb.instances.get",
+    "monitoring.timeSeries.create",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"
   ],
   "name": "roles/alloydb.client",
-  "stage": "BETA",
-  "title": "Cloud AlloyDB Client"
+  "stage": "GA",
+  "title": "AlloyDB Client"
 }

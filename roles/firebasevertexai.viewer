@@ -1,0 +1,14 @@
+{
+  "description": "Read access to Firebase AI Logic resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "firebasevertexai.configs.get",
+    "firebasevertexai.promptTemplates.get",
+    "firebasevertexai.promptTemplates.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/firebasevertexai.viewer",
+  "stage": "BETA",
+  "title": "Firebase AI Logic Viewer"
+}

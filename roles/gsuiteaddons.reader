@@ -2,7 +2,9 @@
   "description": "Read-only access to Google Workspace Add-ons resources",
   "etag": "AA==",
   "includedPermissions": [
+    "chat.bots.get",
     "gsuiteaddons.authorizations.get",
+    "gsuiteaddons.chatAppConfigs.get",
     "gsuiteaddons.deployments.get",
     "gsuiteaddons.deployments.list",
     "resourcemanager.projects.get",

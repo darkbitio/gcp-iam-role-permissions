@@ -13,6 +13,20 @@
     "aiplatform.entityTypes.streamingReadFeatureValues",
     "aiplatform.entityTypes.update",
     "aiplatform.entityTypes.writeFeatureValues",
+    "aiplatform.featureGroups.get",
+    "aiplatform.featureGroups.list",
+    "aiplatform.featureMonitorJobs.get",
+    "aiplatform.featureMonitorJobs.list",
+    "aiplatform.featureMonitors.get",
+    "aiplatform.featureMonitors.list",
+    "aiplatform.featureOnlineStores.get",
+    "aiplatform.featureOnlineStores.list",
+    "aiplatform.featureViewSyncs.get",
+    "aiplatform.featureViewSyncs.list",
+    "aiplatform.featureViews.fetchFeatureValues",
+    "aiplatform.featureViews.get",
+    "aiplatform.featureViews.list",
+    "aiplatform.featureViews.searchNearestEntities",
     "aiplatform.features.create",
     "aiplatform.features.delete",
     "aiplatform.features.get",
@@ -24,5 +38,5 @@
   ],
   "name": "roles/aiplatform.entityTypeOwner",
   "stage": "GA",
-  "title": "Vertex AI Feature Store EntityType owner"
+  "title": "Agent Platform Feature Store EntityType owner"
 }

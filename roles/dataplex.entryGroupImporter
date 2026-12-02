@@ -1,0 +1,13 @@
+{
+  "description": "Grants access to import this entry group for Metadata Job processing.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "dataplex.entryGroups.get",
+    "dataplex.entryGroups.import",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/dataplex.entryGroupImporter",
+  "stage": "GA",
+  "title": "Dataplex Entry Group Importer"
+}

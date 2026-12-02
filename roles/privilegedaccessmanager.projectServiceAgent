@@ -1,0 +1,13 @@
+{
+  "description": "Gives privileged access manager service account access to modify IAM policies on GCP projects",
+  "etag": "AA==",
+  "includedPermissions": [
+    "iam.roles.get",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.getIamPolicy",
+    "resourcemanager.projects.setIamPolicy"
+  ],
+  "name": "roles/privilegedaccessmanager.projectServiceAgent",
+  "stage": "GA",
+  "title": "Privileged Access Manager Project Service Agent"
+}

@@ -1,0 +1,25 @@
+{
+  "description": "Enables full access to security profile and security profile group resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "networksecurity.operations.get",
+    "networksecurity.operations.list",
+    "networksecurity.securityProfileGroups.create",
+    "networksecurity.securityProfileGroups.delete",
+    "networksecurity.securityProfileGroups.get",
+    "networksecurity.securityProfileGroups.list",
+    "networksecurity.securityProfileGroups.update",
+    "networksecurity.securityProfileGroups.use",
+    "networksecurity.securityProfiles.create",
+    "networksecurity.securityProfiles.delete",
+    "networksecurity.securityProfiles.get",
+    "networksecurity.securityProfiles.list",
+    "networksecurity.securityProfiles.update",
+    "networksecurity.securityProfiles.use",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/networksecurity.securityProfileAdmin",
+  "stage": "BETA",
+  "title": "Security Profile Admin"
+}

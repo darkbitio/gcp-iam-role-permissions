@@ -1,0 +1,11 @@
+{
+  "description": "Stateless access to Gemini Data Analytics chat.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "geminidataanalytics.locations.chat",
+    "geminidataanalytics.locations.useDataEngineeringAgent"
+  ],
+  "name": "roles/geminidataanalytics.dataAgentStatelessUser",
+  "stage": "GA",
+  "title": "Gemini Data Analytics Stateless Chat User"
+}

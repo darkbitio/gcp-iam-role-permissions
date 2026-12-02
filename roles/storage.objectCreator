@@ -1,14 +1,17 @@
 {
-  "description": "Access to create objects in GCS.",
+  "description": "Allows users to create objects. Does not give permission to view, delete, or replace objects.",
   "etag": "AA==",
   "includedPermissions": [
     "orgpolicy.policy.get",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list",
+    "storage.folders.create",
+    "storage.managedFolders.create",
     "storage.multipartUploads.abort",
     "storage.multipartUploads.create",
     "storage.multipartUploads.listParts",
-    "storage.objects.create"
+    "storage.objects.create",
+    "storage.objects.createContext"
   ],
   "name": "roles/storage.objectCreator",
   "stage": "GA",

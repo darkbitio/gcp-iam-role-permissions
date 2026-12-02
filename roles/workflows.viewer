@@ -4,14 +4,20 @@
   "includedPermissions": [
     "resourcemanager.projects.get",
     "resourcemanager.projects.list",
+    "workflows.callbacks.list",
     "workflows.executions.get",
     "workflows.executions.list",
     "workflows.locations.get",
     "workflows.locations.list",
     "workflows.operations.get",
     "workflows.operations.list",
+    "workflows.stepEntries.get",
+    "workflows.stepEntries.list",
     "workflows.workflows.get",
-    "workflows.workflows.list"
+    "workflows.workflows.list",
+    "workflows.workflows.listEffectiveTags",
+    "workflows.workflows.listRevision",
+    "workflows.workflows.listTagBindings"
   ],
   "name": "roles/workflows.viewer",
   "stage": "GA",

@@ -1,0 +1,32 @@
+{
+  "description": "Grants access to view connectors, authorizations, and access events.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "agentidentity.accessSummaries.get",
+    "agentidentity.accessSummaries.list",
+    "agentidentity.authProviders.get",
+    "agentidentity.authProviders.getIamPolicy",
+    "agentidentity.authProviders.list",
+    "agentidentity.authProviders.queryWorkloads",
+    "agentidentity.authorizations.get",
+    "agentidentity.authorizations.getIamPolicy",
+    "agentidentity.authorizations.list",
+    "agentidentity.locations.get",
+    "agentidentity.locations.list",
+    "iamconnectors.accessEvents.get",
+    "iamconnectors.accessEvents.list",
+    "iamconnectors.authorizations.get",
+    "iamconnectors.authorizations.list",
+    "iamconnectors.connectors.get",
+    "iamconnectors.connectors.getIamPolicy",
+    "iamconnectors.connectors.list",
+    "iamconnectors.connectors.queryWorkloads",
+    "iamconnectors.locations.get",
+    "iamconnectors.locations.list",
+    "iamconnectors.operations.get",
+    "iamconnectors.operations.list"
+  ],
+  "name": "roles/iamconnectors.viewer",
+  "stage": "BETA",
+  "title": "Connector Viewer"
+}

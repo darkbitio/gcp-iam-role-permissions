@@ -6,18 +6,25 @@
     "billing.accounts.getIamPolicy",
     "billing.accounts.list",
     "billing.credits.list",
+    "commerceoffercatalog.agreements.get",
+    "commerceoffercatalog.agreements.list",
     "commerceoffercatalog.documents.get",
+    "commerceoffercatalog.documents.list",
     "commerceoffercatalog.offers.get",
     "consumerprocurement.accounts.get",
     "consumerprocurement.accounts.list",
     "consumerprocurement.consents.check",
     "consumerprocurement.consents.list",
+    "consumerprocurement.licensePools.enumerateLicensedUsers",
+    "consumerprocurement.licensePools.get",
     "consumerprocurement.orderAttributions.get",
     "consumerprocurement.orderAttributions.list",
     "consumerprocurement.orders.get",
-    "consumerprocurement.orders.list"
+    "consumerprocurement.orders.list",
+    "discoveryengine.billingAccountLicenseConfigs.get",
+    "discoveryengine.billingAccountLicenseConfigs.list"
   ],
   "name": "roles/consumerprocurement.orderViewer",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "Consumer Procurement Order Viewer"
 }

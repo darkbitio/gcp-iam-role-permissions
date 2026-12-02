@@ -1,0 +1,29 @@
+{
+  "description": "Grants access to manage auth providers, authorizations, and access summaries.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "agentidentity.accessSummaries.get",
+    "agentidentity.accessSummaries.list",
+    "agentidentity.authProviders.create",
+    "agentidentity.authProviders.delete",
+    "agentidentity.authProviders.get",
+    "agentidentity.authProviders.getIamPolicy",
+    "agentidentity.authProviders.list",
+    "agentidentity.authProviders.queryWorkloads",
+    "agentidentity.authProviders.revokeAuthorizations",
+    "agentidentity.authProviders.setIamPolicy",
+    "agentidentity.authProviders.undelete",
+    "agentidentity.authProviders.update",
+    "agentidentity.authorizations.create",
+    "agentidentity.authorizations.delete",
+    "agentidentity.authorizations.get",
+    "agentidentity.authorizations.getIamPolicy",
+    "agentidentity.authorizations.list",
+    "agentidentity.authorizations.setIamPolicy",
+    "agentidentity.locations.get",
+    "agentidentity.locations.list"
+  ],
+  "name": "roles/agentidentity.admin",
+  "stage": "GA",
+  "title": "Agent Identity Admin"
+}

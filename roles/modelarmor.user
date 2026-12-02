@@ -1,0 +1,20 @@
+{
+  "description": "Grants access to sanitize APIs for templates, to use and test topics, and to use Model Armor Callout service. Intended for users & applications which plan to use a template, topic, or callout service for sanitization.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "modelarmor.callouts.invoke",
+    "modelarmor.locations.get",
+    "modelarmor.locations.list",
+    "modelarmor.templates.useToSanitizeInput",
+    "modelarmor.templates.useToSanitizeModelResponse",
+    "modelarmor.templates.useToSanitizeOutput",
+    "modelarmor.templates.useToSanitizeUserPrompt",
+    "modelarmor.templates.useToStreamSanitizeModelResponse",
+    "modelarmor.templates.useToStreamSanitizeUserPrompt",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/modelarmor.user",
+  "stage": "GA",
+  "title": "Model Armor User"
+}

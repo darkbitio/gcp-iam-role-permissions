@@ -1,0 +1,20 @@
+{
+  "description": "Access to all Destination resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "networkconnectivity.multicloudDataTransferDestinations.create",
+    "networkconnectivity.multicloudDataTransferDestinations.delete",
+    "networkconnectivity.multicloudDataTransferDestinations.get",
+    "networkconnectivity.multicloudDataTransferDestinations.list",
+    "networkconnectivity.multicloudDataTransferDestinations.update",
+    "networkconnectivity.multicloudDataTransferSupportedServices.get",
+    "networkconnectivity.multicloudDataTransferSupportedServices.list",
+    "networkconnectivity.operations.get",
+    "networkconnectivity.operations.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/networkconnectivity.multicloudDataTransferDestinationAdmin",
+  "stage": "GA",
+  "title": "Destination Admin"
+}

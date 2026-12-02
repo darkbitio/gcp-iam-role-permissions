@@ -1,0 +1,13 @@
+{
+  "description": "Grants edit access to Agent Platform Sessions.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "aiplatform.sessionEvents.append",
+    "aiplatform.sessions.create",
+    "aiplatform.sessions.delete",
+    "aiplatform.sessions.update"
+  ],
+  "name": "roles/aiplatform.sessionEditor",
+  "stage": "GA",
+  "title": "Agent Platform Sessions Editor Role"
+}

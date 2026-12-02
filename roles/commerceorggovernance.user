@@ -1,0 +1,16 @@
+{
+  "description": "Full access to Governed Marketplace features.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "commerceorggovernance.services.get",
+    "commerceorggovernance.services.list",
+    "commerceorggovernance.services.request",
+    "consumerprocurement.entitlements.get",
+    "consumerprocurement.entitlements.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/commerceorggovernance.user",
+  "stage": "BETA",
+  "title": "Governed Marketplace User"
+}

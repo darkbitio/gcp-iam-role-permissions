@@ -1,0 +1,19 @@
+{
+  "description": "Access to Cloud ML and AI resources used by Firebase AI Logic",
+  "etag": "AA==",
+  "includedPermissions": [
+    "aiplatform.endpoints.predict",
+    "aiplatform.interactions.cancel",
+    "aiplatform.interactions.create",
+    "aiplatform.interactions.delete",
+    "aiplatform.interactions.get",
+    "aiplatform.interactions.list",
+    "logging.logEntries.create",
+    "logging.logEntries.route",
+    "serviceusage.services.use",
+    "telemetry.traces.write"
+  ],
+  "name": "roles/firebaseml.serviceAgent",
+  "stage": "GA",
+  "title": "Firebase AI Logic Service Agent"
+}

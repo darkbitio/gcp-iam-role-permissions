@@ -1,0 +1,24 @@
+{
+  "description": "Administrator owning access to Direct Access",
+  "etag": "AA==",
+  "includedPermissions": [
+    "cloudtestservice.devicesession.cancel",
+    "cloudtestservice.devicesession.create",
+    "cloudtestservice.devicesession.get",
+    "cloudtestservice.devicesession.list",
+    "cloudtestservice.devicesession.update",
+    "cloudtestservice.devicesession.use",
+    "cloudtestservice.environmentcatalog.get",
+    "devicestreaming.deviceSessions.cancel",
+    "devicestreaming.deviceSessions.create",
+    "devicestreaming.deviceSessions.get",
+    "devicestreaming.deviceSessions.list",
+    "devicestreaming.deviceSessions.update",
+    "devicestreaming.deviceSessions.use",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/cloudtestservice.directAccessAdmin",
+  "stage": "BETA",
+  "title": "Firebase Test Lab Direct Access Admin"
+}

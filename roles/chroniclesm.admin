@@ -2,11 +2,17 @@
   "description": "Admins can view and modify Chronicle service details.",
   "etag": "AA==",
   "includedPermissions": [
+    "chroniclesm.contracts.get",
+    "chroniclesm.contracts.update",
     "chroniclesm.gcpAssociations.create",
     "chroniclesm.gcpAssociations.delete",
     "chroniclesm.gcpAssociations.get",
+    "chroniclesm.gcpAssociations.list",
+    "chroniclesm.gcpLogFlowFilters.get",
+    "chroniclesm.gcpLogFlowFilters.update",
     "chroniclesm.gcpSettings.get",
-    "chroniclesm.gcpSettings.update"
+    "chroniclesm.gcpSettings.update",
+    "chroniclesm.soarRoleScripts.list"
   ],
   "name": "roles/chroniclesm.admin",
   "stage": "GA",

@@ -1,0 +1,12 @@
+{
+  "description": "Gives permission to call tools on any MCP server enabled by the parent project.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "mcp.tools.call",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/mcp.toolUser",
+  "stage": "GA",
+  "title": "MCP Tool User"
+}

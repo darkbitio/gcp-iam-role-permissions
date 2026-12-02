@@ -1,0 +1,22 @@
+{
+  "description": "Viewer role for Database Insights intelligence data",
+  "etag": "AA==",
+  "includedPermissions": [
+    "databaseinsights.databaseIssues.troubleshoot",
+    "databaseinsights.dbCenter.query",
+    "databaseinsights.dbPerformance.query",
+    "databaseinsights.indexRecommendations.query",
+    "databaseinsights.logs.fetch",
+    "databaseinsights.queryMetrics.fetch",
+    "databaseinsights.queryStats.fetch",
+    "databaseinsights.queryTimeSeries.fetch",
+    "databaseinsights.resourceMetadata.fetch",
+    "databaseinsights.systemMetrics.fetch",
+    "databaseinsights.traces.fetch",
+    "databaseinsights.waitEventStats.fetch",
+    "databaseinsights.waitEventTimeSeries.fetch"
+  ],
+  "name": "roles/databaseinsights.intelligenceViewer",
+  "stage": "BETA",
+  "title": "Database Insights intelligence viewer"
+}

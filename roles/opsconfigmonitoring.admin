@@ -1,0 +1,13 @@
+{
+  "description": "Admin role for Ops Config Monitoring",
+  "etag": "AA==",
+  "includedPermissions": [
+    "opsconfigmonitoring.resourceMetadata.list",
+    "opsconfigmonitoring.resourceMetadata.write",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/opsconfigmonitoring.admin",
+  "stage": "BETA",
+  "title": "Ops Config Monitoring Admin"
+}

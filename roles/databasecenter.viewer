@@ -1,0 +1,26 @@
+{
+  "description": "Viewer role for Database Center resource data",
+  "etag": "AA==",
+  "includedPermissions": [
+    "cloudaicompanion.entitlements.get",
+    "databasecenter.databaseGroups.list",
+    "databasecenter.fleetHealthStats.list",
+    "databasecenter.fleetInsights.list",
+    "databasecenter.fleetStats.list",
+    "databasecenter.locations.list",
+    "databasecenter.products.list",
+    "databasecenter.queryStats.list",
+    "databasecenter.reportConfigs.get",
+    "databasecenter.reportConfigs.list",
+    "databasecenter.userLabels.list",
+    "databasecenter.userTags.list",
+    "databasesconsole.databaseCenterViews.search",
+    "databasesconsole.locations.get",
+    "databasesconsole.locations.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/databasecenter.viewer",
+  "stage": "GA",
+  "title": "Database Center Viewer"
+}

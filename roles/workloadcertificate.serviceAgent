@@ -9,6 +9,8 @@
     "container.customResourceDefinitions.create",
     "container.customResourceDefinitions.get",
     "container.customResourceDefinitions.list",
+    "container.operations.get",
+    "container.thirdPartyObjects.update",
     "gkehub.features.get",
     "gkehub.fleet.create",
     "gkehub.fleet.get",
@@ -21,7 +23,9 @@
     "serviceconsumermanagement.tenancyu.create",
     "serviceconsumermanagement.tenancyu.delete",
     "serviceconsumermanagement.tenancyu.removeResource",
-    "serviceusage.services.use"
+    "serviceusage.services.use",
+    "workloadcertificate.workloadCertificateFeature.get",
+    "workloadcertificate.workloadRegistrations.list"
   ],
   "name": "roles/workloadcertificate.serviceAgent",
   "stage": "GA",

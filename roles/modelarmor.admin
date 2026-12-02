@@ -1,0 +1,25 @@
+{
+  "description": "Grants full access to all modelarmor resources. Intended for administrators & owners.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "modelarmor.callouts.invoke",
+    "modelarmor.locations.get",
+    "modelarmor.locations.list",
+    "modelarmor.templates.create",
+    "modelarmor.templates.delete",
+    "modelarmor.templates.get",
+    "modelarmor.templates.list",
+    "modelarmor.templates.update",
+    "modelarmor.templates.useToSanitizeInput",
+    "modelarmor.templates.useToSanitizeModelResponse",
+    "modelarmor.templates.useToSanitizeOutput",
+    "modelarmor.templates.useToSanitizeUserPrompt",
+    "modelarmor.templates.useToStreamSanitizeModelResponse",
+    "modelarmor.templates.useToStreamSanitizeUserPrompt",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/modelarmor.admin",
+  "stage": "GA",
+  "title": "Model Armor Admin"
+}

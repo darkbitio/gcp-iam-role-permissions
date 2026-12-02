@@ -1,0 +1,22 @@
+{
+  "description": "Grants permission to view and edit Observability, Logging, Trace, and Monitoring scopes",
+  "etag": "AA==",
+  "includedPermissions": [
+    "logging.logScopes.create",
+    "logging.logScopes.delete",
+    "logging.logScopes.get",
+    "logging.logScopes.list",
+    "logging.logScopes.update",
+    "monitoring.metricsScopes.link",
+    "observability.scopes.get",
+    "observability.scopes.update",
+    "observability.traceScopes.create",
+    "observability.traceScopes.delete",
+    "observability.traceScopes.get",
+    "observability.traceScopes.list",
+    "observability.traceScopes.update"
+  ],
+  "name": "roles/observability.scopesEditor",
+  "stage": "GA",
+  "title": "Observability Scopes Editor"
+}

@@ -2,8 +2,11 @@
   "description": "Full access to queues and tasks.",
   "etag": "AA==",
   "includedPermissions": [
+    "cloudtasks.cmekConfig.get",
+    "cloudtasks.cmekConfig.update",
     "cloudtasks.locations.get",
     "cloudtasks.locations.list",
+    "cloudtasks.operations.get",
     "cloudtasks.queues.create",
     "cloudtasks.queues.delete",
     "cloudtasks.queues.get",
@@ -25,6 +28,6 @@
     "resourcemanager.projects.list"
   ],
   "name": "roles/cloudtasks.admin",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "Cloud Tasks Admin"
 }

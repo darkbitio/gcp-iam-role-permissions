@@ -3,6 +3,12 @@
   "etag": "AA==",
   "includedPermissions": [
     "commercebusinessenablement.leadgenConfig.get",
+    "commercebusinessenablement.partnerAccounts.get",
+    "commercebusinessenablement.partnerAccounts.list",
+    "commercebusinessenablement.partnerInfo.get",
+    "commercebusinessenablement.resellerConfig.get",
+    "commercebusinessenablement.resellerRestrictions.list",
+    "resourcemanager.organizations.get",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"
   ],

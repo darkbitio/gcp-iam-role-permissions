@@ -3,11 +3,14 @@
   "etag": "AA==",
   "includedPermissions": [
     "firebaseappcheck.appAttestConfig.get",
+    "firebaseappcheck.automations.get",
+    "firebaseappcheck.automations.list",
     "firebaseappcheck.debugTokens.get",
     "firebaseappcheck.deviceCheckConfig.get",
     "firebaseappcheck.playIntegrityConfig.get",
     "firebaseappcheck.recaptchaEnterpriseConfig.get",
     "firebaseappcheck.recaptchaV3Config.get",
+    "firebaseappcheck.resourcePolicies.get",
     "firebaseappcheck.safetyNetConfig.get",
     "firebaseappcheck.services.get"
   ],

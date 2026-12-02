@@ -1,5 +1,5 @@
 {
-  "description": "Read only access to metadata.",
+  "description": "Read only access to metadata within table and fileset entities and partitions.",
   "etag": "AA==",
   "includedPermissions": [
     "dataplex.assets.get",
@@ -9,7 +9,9 @@
     "dataplex.partitions.get",
     "dataplex.partitions.list",
     "dataplex.zones.get",
-    "dataplex.zones.list"
+    "dataplex.zones.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
   ],
   "name": "roles/dataplex.metadataReader",
   "stage": "GA",

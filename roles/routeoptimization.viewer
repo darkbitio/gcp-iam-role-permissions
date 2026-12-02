@@ -1,0 +1,13 @@
+{
+  "description": "This role can view any long-running Operations.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list",
+    "routeoptimization.locations.use",
+    "routeoptimization.operations.get"
+  ],
+  "name": "roles/routeoptimization.viewer",
+  "stage": "GA",
+  "title": "Route Optimization Viewer"
+}

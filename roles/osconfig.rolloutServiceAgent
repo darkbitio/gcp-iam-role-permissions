@@ -1,0 +1,13 @@
+{
+  "description": "Grants OS Config Rollout Service Account access to zonal OS Config resources.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "osconfig.operations.get",
+    "osconfig.osPolicyAssignments.delete",
+    "osconfig.osPolicyAssignments.get",
+    "osconfig.osPolicyAssignments.update"
+  ],
+  "name": "roles/osconfig.rolloutServiceAgent",
+  "stage": "GA",
+  "title": "Cloud OS Config Rollout Service Agent"
+}

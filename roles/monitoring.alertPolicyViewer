@@ -3,9 +3,11 @@
   "etag": "AA==",
   "includedPermissions": [
     "monitoring.alertPolicies.get",
-    "monitoring.alertPolicies.list"
+    "monitoring.alertPolicies.list",
+    "monitoring.alertPolicies.listEffectiveTags",
+    "monitoring.alertPolicies.listTagBindings"
   ],
   "name": "roles/monitoring.alertPolicyViewer",
-  "stage": "BETA",
+  "stage": "GA",
   "title": "Monitoring AlertPolicy Viewer"
 }

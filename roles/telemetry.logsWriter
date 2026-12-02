@@ -1,0 +1,10 @@
+{
+  "description": "Access to write logs.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "logging.logEntries.create"
+  ],
+  "name": "roles/telemetry.logsWriter",
+  "stage": "GA",
+  "title": "Cloud Telemetry Logs Writer"
+}

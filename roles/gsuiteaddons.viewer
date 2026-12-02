@@ -1,0 +1,16 @@
+{
+  "description": "Viewer role for Google Workspace Add-ons",
+  "etag": "AA==",
+  "includedPermissions": [
+    "chat.bots.get",
+    "gsuiteaddons.authorizations.get",
+    "gsuiteaddons.chatAppConfigs.get",
+    "gsuiteaddons.deployments.get",
+    "gsuiteaddons.deployments.list",
+    "resourcemanager.projects.get",
+    "resourcemanager.projects.list"
+  ],
+  "name": "roles/gsuiteaddons.viewer",
+  "stage": "GA",
+  "title": "Google Workspace Add-ons Viewer"
+}
