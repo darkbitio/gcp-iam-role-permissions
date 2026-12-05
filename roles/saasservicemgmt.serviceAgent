@@ -20,8 +20,6 @@
     "artifactregistry.repositories.downloadArtifacts",
     "artifactregistry.repositories.get",
     "artifactregistry.repositories.uploadArtifacts",
-    "cloudsecuritycompliance.frameworks.get",
-    "cloudsecuritycompliance.frameworks.list",
     "config.deployments.create",
     "config.deployments.delete",
     "config.deployments.get",

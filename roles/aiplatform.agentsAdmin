@@ -14,7 +14,6 @@
     "aiplatform.agents.get",
     "aiplatform.agents.getIamPolicy",
     "aiplatform.agents.list",
-    "aiplatform.agents.search",
     "aiplatform.agents.suspend",
     "aiplatform.agents.unsuspend",
     "aiplatform.agents.update",

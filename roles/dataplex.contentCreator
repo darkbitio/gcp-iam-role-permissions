@@ -4,7 +4,6 @@
   "includedPermissions": [
     "dataplex.entryGroups.createContextSet",
     "dataplex.entryGroups.list",
-    "dataplex.operations.get",
     "resourcemanager.projects.get",
     "resourcemanager.projects.list"
   ],
