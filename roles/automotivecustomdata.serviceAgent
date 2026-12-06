@@ -1,0 +1,12 @@
+{
+  "description": "Grants the Automotive Custom Data service access to read customer-provided Cloud Storage objects.",
+  "etag": "AA==",
+  "includedPermissions": [
+    "pubsub.topics.publish",
+    "storage.objects.get",
+    "storage.objects.list"
+  ],
+  "name": "roles/automotivecustomdata.serviceAgent",
+  "stage": "ALPHA",
+  "title": "Automotive Custom Data Service Agent"
+}

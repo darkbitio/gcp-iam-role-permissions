@@ -1,5 +1,5 @@
 {
-  "description": "Editor role for the Network Connectivity API",
+  "description": "Editor role for Network Connectivity",
   "etag": "AA==",
   "includedPermissions": [
     "networkconnectivity.gatewayAdvertisedRoutes.create",

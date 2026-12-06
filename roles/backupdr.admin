@@ -76,7 +76,6 @@
     "backupdr.backupVaults.update",
     "backupdr.bindingMatchingResources.list",
     "backupdr.bvbackups.delete",
-    "backupdr.bvbackups.fetchForAlloydbCluster",
     "backupdr.bvbackups.fetchForCloudSqlInstance",
     "backupdr.bvbackups.fetchForComputeDisk",
     "backupdr.bvbackups.fetchForComputeInstance",
