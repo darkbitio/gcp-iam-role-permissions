@@ -20,6 +20,6 @@
     "resourcemanager.folders.list"
   ],
   "name": "roles/compute.folderVmExtensionPolicyViewer",
-  "stage": "GA",
+  "stage": "BETA",
   "title": "Folder level Compute VM extension policies viewer"
 }
